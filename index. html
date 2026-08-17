@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Email confermata • Accanto</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Arial, sans-serif;
+      background:
+        radial-gradient(circle at top, #f1eaff 0%, transparent 45%),
+        linear-gradient(180deg, #ffffff 0%, #faf8ff 100%);
+      color: #201c2b;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 430px;
+      background: rgba(255, 255, 255, 0.96);
+      border: 1px solid #ece7f5;
+      border-radius: 30px;
+      padding: 34px 28px;
+      text-align: center;
+      box-shadow: 0 22px 60px rgba(78, 55, 120, 0.14);
+    }
+
+    .check {
+      width: 92px;
+      height: 92px;
+      margin: 0 auto 24px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-size: 48px;
+      color: white;
+      background: linear-gradient(135deg, #7357e8, #e91e9b, #ff9f32);
+      box-shadow: 0 12px 30px rgba(115, 87, 232, 0.30);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 30px;
+      font-weight: 800;
+    }
+
+    p {
+      margin: 12px 0 0;
+      color: #77727f;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    .button {
+      display: block;
+      margin-top: 28px;
+      padding: 17px 24px;
+      border-radius: 18px;
+      color: white;
+      text-decoration: none;
+      font-size: 17px;
+      font-weight: 700;
+      background: linear-gradient(135deg, #7357e8, #e91e9b, #ff9f32);
+      box-shadow: 0 10px 25px rgba(115, 87, 232, 0.25);
+    }
+
+    .small {
+      margin-top: 18px;
+      font-size: 13px;
+      color: #aaa4b0;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="card">
+    <div class="check">✓</div>
+
+    <h1>Email confermata!</h1>
+
+    <p>
+      Perfetto, il tuo indirizzo email è stato verificato.<br>
+      Il tuo posto su Accanto è pronto.
+    </p>
+
+    <a class="button" href="accanto://login-callback/">
+      Apri Accanto
+    </a>
+
+    <p class="small">
+      Se l'app non si apre automaticamente, tocca il pulsante qui sopra.
+    </p>
+  </main>
+</body>
+</html>
